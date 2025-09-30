@@ -1,0 +1,24 @@
+server:
+  port: 8080
+  servlet:
+    session:
+      persistent: false
+spring:
+  thymeleaf:
+    cache: false
+    prefix: classpath:templates//
+    suffix: .html
+    mode: HTML
+    encoding: UTF-8
+  devtools:
+    livereload:
+      enabled: true
+    restart:
+      enabled: true
+
+
+# ?? API
+
+kakao:
+  api:
+    key: 5617b43c5e1f8f47e45f4d510a88e8fc
